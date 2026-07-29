@@ -6,27 +6,6 @@ VibeflowAI conducts a short, natural conversation — powered by GPT-4o — to u
 
 ---
 
-## Table of Contents
-
-- [Screenshots](#screenshots)
-- [System Architecture](#system-architecture)
-- [How It Works](#how-it-works)
-- [Features](#features)
-- [Technology Stack](#technology-stack)
-- [Project Structure](#project-structure)
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Backend Setup](#backend-setup)
-  - [Frontend Setup](#frontend-setup)
-  - [Spotify Developer Setup](#spotify-developer-setup)
-- [Environment Variables](#environment-variables)
-- [API Reference](#api-reference)
-- [Mood Profile Schema](#mood-profile-schema)
-- [Machine Learning — KNN Classifier](#machine-learning--knn-classifier)
-- [Technical Notes](#technical-notes)
-- [License](#license)
-
----
 
 ## Screenshots
 
@@ -138,46 +117,6 @@ The frontend polls for the recommendation payload and renders a grid of track ca
 
 ---
 
-## Project Structure
-
-```
-VibeflowAI/
-|
-+-- backend/
-|   +-- main.py              # FastAPI application, routing, lifespan management
-|   +-- chat.py              # GPT-4o conversation engine and mood profile parser
-|   +-- mood_analyzer.py     # Scikit-learn KNN classifier (15 vibe labels)
-|   +-- spotify.py           # Spotify Web API integration via Spotipy
-|   +-- database.py          # MongoDB connection and session persistence (Motor)
-|   +-- models.py            # Pydantic request/response schemas
-|   +-- requirements.txt     # Python dependencies
-|   +-- .env                 # Local environment variables (not committed)
-|
-+-- frontend/
-|   +-- src/
-|   |   +-- App.tsx          # Root component, routing, session state
-|   |   +-- components/
-|   |   |   +-- Landing.tsx  # Landing / welcome screen
-|   |   |   +-- Chat.tsx     # Conversation interface
-|   |   |   +-- Analysis.tsx # Analysis in-progress screen
-|   |   |   +-- Dashboard.tsx# Mood metrics + Spotify track grid
-|   |   +-- api/             # API client functions
-|   |   +-- types/           # TypeScript interfaces
-|   |   +-- index.css        # Global styles
-|   +-- index.html
-|   +-- vite.config.ts
-|   +-- package.json
-|
-+-- assets/
-|   +-- chat_ui.png          # Chat interface screenshot
-|   +-- dashboard_ui.png     # Dashboard screenshot
-|   +-- system_architecture.png
-|
-+-- test_api.py              # Manual API test script
-+-- README.md
-```
-
----
 
 ## Getting Started
 
