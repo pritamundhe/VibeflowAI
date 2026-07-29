@@ -76,7 +76,7 @@ def extract_analysis(text: str):
 
     parts = text.split("[ANALYSIS_COMPLETE]")
     conversation_part = parts[0].strip()
-
+    
     try:
         json_match = re.search(r'\{[\s\S]+\}', parts[1])
         if json_match:
@@ -118,3 +118,5 @@ def chat_with_user(history: list, user_message: str) -> tuple:
 
 def get_opening_message() -> str:
     return OPENING_MESSAGE
+
+
